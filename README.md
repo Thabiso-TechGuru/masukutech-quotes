@@ -54,4 +54,4 @@ npm run dev
 
 ## AI use
 
-Built with Claude as the AI coding tool. It wrote the code from a product brief, and the main flows were tested in a real browser against Postgres.
+Built with Claude as the AI coding tool. Claude wrote the code, and the main flows were tested in a real browser against Postgres.
