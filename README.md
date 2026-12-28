@@ -2,7 +2,9 @@
 
 Clients ask for a website quote, then follow the project on a private link until launch. The business runs every request from one dashboard.
 
-**Try it:** open the dashboard and choose "Open the demo". The clients there are made up.
+**Live app:** https://masukutech-quotes-k5yu.onrender.com (free hosting, so the first load can take a minute)
+
+**Try it:** open the [dashboard](https://masukutech-quotes-k5yu.onrender.com/dashboard) and choose "Open the demo". The clients there are made up.
 
 ## What it does
 
